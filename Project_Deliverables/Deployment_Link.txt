@@ -1,0 +1,13 @@
+# ShopSmart Deployment Information
+
+**Project Name:** ShopSmart – Digital Grocery Web Application
+**Team ID:** LTVIP2026TMIDS87692
+
+**GitHub Repository:** 
+https://github.com/sandeep-0343/ShopEz.git
+
+**Live Frontend URL:** 
+http://localhost:3000
+
+**Backend API URL:**
+http://localhost:5000/api
